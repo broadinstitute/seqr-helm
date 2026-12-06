@@ -8,8 +8,8 @@ maintainers:
   - name: seqr
     email: seqr@broadinstitute.org
 type: application
-version: 2.196.0
-appVersion: "8ea54e310340f6ef50d11b48544e6eca189dcd1e"
+version: 2.197.0
+appVersion: "e920d5a64cd0027d0e578f8dabc0ddd5a8274854"
 dependencies:
   - name: lib
     version: 1.1.0

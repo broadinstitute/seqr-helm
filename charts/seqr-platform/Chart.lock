@@ -1,15 +1,15 @@
 dependencies:
 - name: seqr
   repository: https://broadinstitute.github.io/seqr-helm
-  version: 3.55.0
+  version: 3.56.0
 - name: pipeline-runner
   repository: https://broadinstitute.github.io/seqr-helm
-  version: 2.196.0
+  version: 2.197.0
 - name: vlm
   repository: https://broadinstitute.github.io/seqr-helm
   version: 2.9.0
 - name: lib
   repository: https://broadinstitute.github.io/seqr-helm
   version: 1.1.0
-digest: sha256:94ee6efec67ea1ecba99b82f5c42e1f528c66c48916e6078161072441599ba62
-generated: "2026-11-24T20:48:48.505990626Z"
+digest: sha256:032b20ded91463a1cda09d573eecc742893802fc876c006764a255fbcd59868f
+generated: "2026-12-06T22:33:23.1905599Z"

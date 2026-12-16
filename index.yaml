@@ -2370,6 +2370,30 @@ entries:
     version: 0.1.0
   pipeline-runner:
   - apiVersion: v2
+    appVersion: cc965632fd7b104a343784f7fcc1615ade6c7c24
+    created: "2026-12-16T13:27:55.821667958Z"
+    dependencies:
+    - import-values:
+      - child: exports.global
+        parent: global
+      name: lib
+      repository: file://../lib
+      version: 1.1.0
+    description: A Helm chart for deploying the loading pipeline of Seqr, an open
+      source software platform for rare disease genomics
+    digest: 25036850eaf793f8b7a5fbb6e503f49ddf702c5b2926b231aad7b6eb20130cad
+    maintainers:
+    - email: seqr@broadinstitute.org
+      name: seqr
+    name: pipeline-runner
+    sources:
+    - https://github.com/broadinstitute/seqr-helm
+    - https://github.com/broadinstitute/seqr-loading-pipelines
+    type: application
+    urls:
+    - https://github.com/broadinstitute/seqr-helm/releases/download/pipeline-runner-2.198.0/pipeline-runner-2.198.0.tgz
+    version: 2.198.0
+  - apiVersion: v2
     appVersion: e920d5a64cd0027d0e578f8dabc0ddd5a8274854
     created: "2026-12-06T21:24:24.872631538Z"
     dependencies:
@@ -10983,6 +11007,43 @@ entries:
     - https://github.com/broadinstitute/seqr-helm/releases/download/pipeline-runner-0.1.0-dev/pipeline-runner-0.1.0-dev.tgz
     version: 0.1.0-dev
   seqr:
+  - apiVersion: v2
+    appVersion: cc965632fd7b104a343784f7fcc1615ade6c7c24
+    created: "2026-12-16T13:27:56.103539727Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 19.0.2
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 15.5.31
+    - condition: clickhouse.enabled
+      name: clickhouse
+      repository: https://charts.bitnami.com/bitnami
+      version: 9.2.2
+    - import-values:
+      - child: exports.global
+        parent: global
+      name: lib
+      repository: file://../lib
+      version: 1.1.0
+    description: A Helm chart for deploying the Seqr app, an open source software
+      platform for rare disease genomics
+    digest: 75271e7bfc60712c8ea8c5de3a89505d6e031f67f1c1c098e82fc1d5c5a7f699
+    home: https://seqr.broadinstitute.org
+    maintainers:
+    - email: seqr@broadinstitute.org
+      name: seqr
+    name: seqr
+    sources:
+    - https://github.com/broadinstitute/seqr
+    - https://github.com/broadinstitute/seqr-helm
+    type: application
+    urls:
+    - https://github.com/broadinstitute/seqr-helm/releases/download/seqr-3.57.0/seqr-3.57.0.tgz
+    version: 3.57.0
   - apiVersion: v2
     appVersion: e920d5a64cd0027d0e578f8dabc0ddd5a8274854
     created: "2026-12-06T21:24:25.135388984Z"
@@ -30642,4 +30703,4 @@ entries:
     urls:
     - https://github.com/broadinstitute/seqr-helm/releases/download/vlm-0.0.1/vlm-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-06T22:43:53.711955309Z"
+generated: "2026-12-16T13:27:56.105584556Z"

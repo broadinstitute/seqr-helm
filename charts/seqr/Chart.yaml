@@ -9,7 +9,7 @@ maintainers:
   - name: seqr
     email: seqr@broadinstitute.org
 type: application
-version: 3.57.0
+version: 3.57.1
 appVersion: "cc965632fd7b104a343784f7fcc1615ade6c7c24"
 dependencies:
   - name: redis

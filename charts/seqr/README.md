@@ -1,6 +1,6 @@
 # seqr
 
-![Version: 3.57.0](https://img.shields.io/badge/Version-3.57.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: cc965632fd7b104a343784f7fcc1615ade6c7c24](https://img.shields.io/badge/AppVersion-cc965632fd7b104a343784f7fcc1615ade6c7c24-informational?style=flat-square)
+![Version: 3.57.1](https://img.shields.io/badge/Version-3.57.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: cc965632fd7b104a343784f7fcc1615ade6c7c24](https://img.shields.io/badge/AppVersion-cc965632fd7b104a343784f7fcc1615ade6c7c24-informational?style=flat-square)
 
 A Helm chart for deploying the Seqr app, an open source software platform for rare disease genomics
 
